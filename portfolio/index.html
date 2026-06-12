@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Karan Portfolio</title>
+
+  <!-- Google Font -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:#f3f4f6;
+      overflow-x:hidden;
+    }
+
+    /* ================= NAVBAR ================= */
+
+    nav{
+      width:100%;
+      height:80px;
+
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+
+      padding:0 80px;
+
+      background:white;
+
+      position:sticky;
+      top:0;
+
+      z-index:1000;
+
+      box-shadow:0 2px 15px rgba(0,0,0,0.08);
+    }
+
+    .logo{
+      font-size:32px;
+      font-weight:700;
+      color:#111827;
+    }
+
+    .logo span{
+      color:#ff6b00;
+    }
+
+    nav ul{
+      display:flex;
+      gap:35px;
+      list-style:none;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:#374151;
+      font-size:18px;
+      font-weight:500;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#ff6b00;
+    }
+
+    /* ================= HERO SECTION ================= */
+
+    .hero{
+      width:100%;
+      min-height:100vh;
+
+      display:flex;
+
+      background:white;
+    }
+
+    .left{
+      width:50%;
+
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+
+      padding:80px;
+    }
+
+    .left h3{
+      font-size:28px;
+      color:#ff6b00;
+      margin-bottom:15px;
+    }
+
+    .left h1{
+      font-size:72px;
+      line-height:1.2;
+      color:#111827;
+      margin-bottom:25px;
+    }
+
+    .left h1 span{
+      color:#ff6b00;
+    }
+
+    .left p{
+      font-size:22px;
+      line-height:1.8;
+      color:#4b5563;
+      margin-bottom:40px;
+      max-width:600px;
+    }
+
+    .btn{
+      width:fit-content;
+      text-decoration:none;
+      background:#ff6b00;
+      color:white;
+      padding:16px 40px;
+      border-radius:12px;
+      font-size:18px;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#e85d00;
+      transform:translateY(-5px);
+    }
+
+    .right{
+      width:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#fff7ed;
+    }
+
+    .right img{
+      width:85%;
+      border-radius:30px;
+      box-shadow:0 25px 50px rgba(0,0,0,0.15);
+    }
+
+    /* ================= SECTION TITLE ================= */
+
+    .section-title{
+      text-align:center;
+      font-size:55px;
+      color:#111827;
+      margin-bottom:70px;
+    }
+
+    /* ================= ABOUT SECTION ================= */
+
+    .about-section{
+      width:100%;
+      padding:100px 20px;
+      background:#f3f4f6;
+    }
+
+    .about-container{
+      max-width:1100px;
+      margin:auto;
+      background:white;
+      border-radius:22px;
+      padding:50px;
+
+      display:flex;
+      align-items:center;
+      gap:60px;
+
+      box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .about-image{
+      width:35%;
+    }
+
+    .about-image img{
+      width:100%;
+      border-radius:50%;
+      border:8px solid #e5e7eb;
+    }
+
+    .about-content{
+      width:65%;
+    }
+
+    .about-content h2{
+      font-size:50px;
+      margin-bottom:15px;
+    }
+
+    .underline{
+      width:80px;
+      height:5px;
+      background:#ff6b00;
+      border-radius:10px;
+      margin-bottom:30px;
+    }
+
+    .about-content p{
+      font-size:22px;
+      line-height:1.9;
+      color:#4b5563;
+      margin-bottom:20px;
+    }
+
+    /* ================= EDUCATION ================= */
+
+    .education-section{
+      width:100%;
+      padding:100px 20px;
+      background:white;
+    }
+
+    .education-container{
+      max-width:1300px;
+      margin:auto;
+
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+
+      gap:35px;
+    }
+
+    .education-card{
+      background:#f9fafb;
+      padding:35px;
+      border-radius:20px;
+      border-left:6px solid #4f46e5;
+
+      box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+      transition:0.3s;
+    }
+
+    .education-card:hover{
+      transform:translateY(-8px);
+    }
+
+    .education-card h3{
+      font-size:30px;
+      margin-bottom:15px;
+    }
+
+    .education-card h4{
+      font-size:22px;
+      margin-bottom:12px;
+    }
+
+    .education-card p{
+      font-size:18px;
+      line-height:1.8;
+    }
+
+    /* ================= SKILLS ================= */
+
+    .skills-section{
+      width:100%;
+      padding:100px 20px;
+      background:#f3f4f6;
+    }
+
+    .skills-container{
+      max-width:1300px;
+      margin:auto;
+
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+      gap:30px;
+    }
+
+    .skill-card{
+      background:white;
+      border-radius:20px;
+      padding:35px 20px;
+      text-align:center;
+
+      box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+      transition:0.3s;
+    }
+
+    .skill-card:hover{
+      transform:translateY(-8px);
+    }
+
+    .skill-card img{
+      width:70px;
+      height:70px;
+      object-fit:contain;
+      margin-bottom:20px;
+    }
+
+    .skill-card h3{
+      font-size:22px;
+    }
+
+    /* ================= PROJECTS ================= */
+
+    .project-section{
+      width:100%;
+      padding:100px 20px;
+      background:white;
+    }
+
+    .project-container{
+      max-width:1300px;
+      margin:auto;
+
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+
+      gap:35px;
+    }
+
+    .project-card{
+      position:relative;
+      overflow:hidden;
+      border-radius:20px;
+      min-height:260px;
+      padding:30px;
+      display:flex;
+      align-items:flex-end;
+
+      background:linear-gradient(135deg,#111827,#374151);
+
+      box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    .project-overlay{
+      position:absolute;
+      top:0;
+      left:0;
+
+      width:100%;
+      height:100%;
+
+      background:rgba(0,0,0,0.65);
+
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+
+      opacity:0;
+      transition:0.4s;
+    }
+
+    .project-card:hover .project-overlay{
+      opacity:1;
+    }
+
+    .project-card:hover{
+      transform:translateY(-8px);
+    }
+
+    .project-card:nth-child(1){
+      background:linear-gradient(135deg,#0f172a,#2563eb);
+    }
+
+    .project-card:nth-child(2){
+      background:linear-gradient(135deg,#14532d,#22c55e);
+    }
+
+    .project-card:nth-child(3){
+      background:linear-gradient(135deg,#7c2d12,#f97316);
+    }
+
+    .project-content{
+      position:relative;
+      z-index:1;
+      color:white;
+      width:100%;
+    }
+
+    .project-content span{
+      display:inline-block;
+      font-size:14px;
+      letter-spacing:1px;
+      text-transform:uppercase;
+      opacity:0.8;
+      margin-bottom:12px;
+    }
+
+    .project-content h3{
+      font-size:30px;
+      margin-bottom:12px;
+    }
+
+    .project-content p{
+      font-size:18px;
+      line-height:1.7;
+      margin-bottom:22px;
+      max-width:320px;
+      opacity:0.92;
+    }
+
+    .project-overlay h3{
+      color:white;
+      font-size:30px;
+      margin-bottom:20px;
+    }
+
+    .project-overlay a{
+      text-decoration:none;
+      background:#ff6b00;
+      color:white;
+      padding:12px 28px;
+      border-radius:10px;
+      font-weight:600;
+    }
+
+    /* ================= CONTACT ================= */
+
+    .contact-section{
+      width:100%;
+      padding:120px 20px;
+
+      background:linear-gradient(to bottom,#f3f4f6,#e5e7eb);
+
+      position:relative;
+      overflow:hidden;
+    }
+
+    .contact-container{
+      max-width:750px;
+      margin:auto;
+
+      background:rgba(255,255,255,0.8);
+
+      border-radius:35px;
+
+      padding:60px;
+
+      box-shadow:
+      0 20px 40px rgba(0,0,0,0.12),
+      0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .input-box{
+      width:100%;
+      background:#ede9f3;
+      border-radius:20px;
+
+      margin-bottom:30px;
+
+      display:flex;
+      align-items:center;
+
+      padding:0 25px;
+    }
+
+    .input-box i{
+      font-size:24px;
+      margin-right:18px;
+      color:#374151;
+    }
+
+    .input-box input{
+      width:100%;
+      height:75px;
+      border:none;
+      outline:none;
+      background:transparent;
+      font-size:20px;
+    }
+
+    .input-box textarea{
+      width:100%;
+      height:180px;
+      border:none;
+      outline:none;
+      background:transparent;
+      resize:none;
+      padding:25px 0;
+      font-size:20px;
+    }
+
+    .contact-btn{
+      width:100%;
+      height:75px;
+      border:none;
+      border-radius:50px;
+
+      background:linear-gradient(to right,#0f5c7a,#2563eb);
+
+      color:white;
+
+      font-size:26px;
+      font-weight:600;
+
+      cursor:pointer;
+    }
+
+    /* ================= FOOTER ================= */
+
+    footer{
+      width:100%;
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:25px 20px;
+      font-size:20px;
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media(max-width:1000px){
+
+      nav{
+        padding:20px;
+        flex-direction:column;
+        height:auto;
+        gap:20px;
+      }
+
+      nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+
+      .hero{
+        flex-direction:column;
+      }
+
+      .left,
+      .right{
+        width:100%;
+      }
+
+      .left{
+        text-align:center;
+        align-items:center;
+        padding:60px 30px;
+      }
+
+      .left h1{
+        font-size:52px;
+      }
+
+      .about-container{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .about-image,
+      .about-content{
+        width:100%;
+      }
+
+      .underline{
+        margin:auto auto 30px;
+      }
+
+      .education-container,
+      .project-container{
+        grid-template-columns:1fr;
+      }
+
+      .section-title{
+        font-size:42px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+
+  <nav>
+
+    <div class="logo">
+      Karan<span>.</span>
+    </div>
+
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- ================= HERO ================= -->
+
+  <section class="hero" id="home">
+
+    <div class="left">
+
+      <h3>Hello 👋</h3>
+
+      <h1>
+        I'm <span>Karan</span><br>
+        Web Developer
+      </h1>
+
+      <p>
+        I build modern responsive websites using
+        HTML, CSS, JavaScript, React, Node.js and MongoDB.
+      </p>
+
+      <a href="#projects" class="btn">
+        View Portfolio
+      </a>
+
+    </div>
+
+    <div class="right">
+
+      <img src="programmer_v_02.jpg" alt="Developer Image">
+
+    </div>
+
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+
+  <section class="about-section" id="about">
+
+    <div class="about-container">
+
+      <div class="about-image">
+        <img src="profile.jpeg" alt="About Me">
+      </div>
+
+      <div class="about-content">
+
+        <h2>About Me</h2>
+
+        <div class="underline"></div>
+
+     <p>  I'm a passionate <strong>MERN Stack Developer</strong> who loves building  modern, responsive, and high-performance web applications with clean design  and smooth user experience.</p><p>  I specialize in both <strong>Frontend</strong> and <strong>Backend Development</strong>,  creating attractive interfaces and powerful server-side applications using  modern technologies.</p><p>  My expertise includes <strong>MongoDB, Express.js, React.js, Node.js</strong>,  REST API development, database management, authentication systems,  and full stack web application development.</p><p>  I also have strong knowledge of <strong>Bootstrap</strong> and  <strong>Tailwind CSS</strong> for building beautiful, responsive,  and mobile-friendly user interfaces with modern UI/UX design.</p><p>  I enjoy transforming creative ideas into real-world digital products  and continuously learning new technologies to improve my skills  and build scalable applications.</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+
+  <section class="education-section" id="education">
+
+    <h2 class="section-title">Education</h2>
+
+    <div class="education-container">
+
+      <div class="education-card">
+
+        <h3>🎓 BCS</h3>
+
+        <h4>SMBST College Sangamner</h4>
+
+        <p>2023 - 2026</p>
+
+        <p>CGPA: 8.00</p>
+
+      </div>
+
+      <div class="education-card">
+
+        <h3>📘 HSC 12th</h3>
+
+        <h4>Sarvodaya Vidya Mandir khirvire</h4>
+
+        <p>2022 - 2023</p>
+
+        <p>66.33%</p>
+
+      </div>
+
+      <div class="education-card">
+
+        <h3>📕 SSC 10th</h3>
+
+        <h4>Sarvodaya Vidya Mandir khirvire</h4>
+
+        <p>2021 - 2022</p>
+
+        <p>75.00%</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+
+  <section class="skills-section" id="skills">
+
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-container">
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png">
+        <h3>HTML</h3>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png">
+        <h3>CSS</h3>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png">
+        <h3>JavaScript</h3>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg">
+        <h3>Tailwind CSS</h3>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968672.png">
+        <h3>Bootstrap</h3>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn.worldvectorlogo.com/logos/react-2.svg">
+        <h3>React</h3>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn.worldvectorlogo.com/logos/nodejs-icon.svg">
+        <h3>Node JS</h3>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn.worldvectorlogo.com/logos/express-109.svg">
+        <h3>Express JS</h3>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-1.svg">
+        <h3>MongoDB</h3>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png">
+        <h3>Python</h3>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png">
+        <h3>Java</h3>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919836.png">
+        <h3>MySQL</h3>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png">
+        <h3>C</h3>
+      </div>
+
+      <div class="skill-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg">
+        <h3>C++</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+
+  <section class="project-section" id="projects">
+
+    <h2 class="section-title">Projects</h2>
+
+    <p style="text-align:center;font-size:20px;color:#4b5563;margin:-35px auto 50px;max-width:760px;">
+      These are the projects I want to show now. More projects will be added later.
+    </p>
+
+    <div class="project-container">
+
+      <div class="project-card">
+
+        <div class="project-content">
+          <span>Project 01</span>
+          <h3>Calculator Project</h3>
+          <p>A clean calculator app with a live deployed URL.</p>
+          <a href="https://6a147d0f39f53b60061f9d36--tourmaline-praline-7a957a.netlify.app/" target="_blank" rel="noopener noreferrer">View Project</a>
+        </div>
+
+      </div>
+
+      <div class="project-card">
+
+        <div class="project-content">
+          <span>Project 02</span>
+          <h3>Vegetable Shop</h3>
+          <p>An online vegetable shop project with a deployed preview.</p>
+          <a href="https://serene-kangaroo-8fd1dd.netlify.app/" target="_blank" rel="noopener noreferrer">View Project</a>
+        </div>
+
+      </div>
+
+      <div class="project-card">
+
+        <div class="project-content">
+          <span>Project 03</span>
+          <h3>Todo App</h3>
+          <p>A simple todo application with the live Netlify URL attached.</p>
+          <a href="https://keen-sunshine-453466.netlify.app/" target="_blank" rel="noopener noreferrer">View Project</a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+
+  <section class="contact-section" id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-container">
+
+      <div class="input-box">
+
+        <i class="fa-regular fa-user"></i>
+
+        <input type="text" placeholder="Your Name">
+
+      </div>
+
+      <div class="input-box">
+
+        <i class="fa-regular fa-envelope"></i>
+
+        <input type="email" placeholder="Your Email">
+
+      </div>
+
+      <div class="input-box">
+
+        <textarea placeholder="Your Message"></textarea>
+
+      </div>
+
+      <button class="contact-btn">
+        Send Message
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer>
+
+    © 2025 Karan Portfolio | All Rights Reserved
+
+  </footer>
+
+</body>
+
+</html>
